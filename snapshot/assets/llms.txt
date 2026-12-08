@@ -1,0 +1,60 @@
+# CRZ.STUDIO
+
+> CRZ.STUDIO is an independent web design and development studio building custom websites, Next.js sites and headless Shopify stores. Projects from $2,000.
+
+CRZ.STUDIO is an independent studio for brands that refuse to blend in. We design, build and animate custom websites, from the first sketch to launch day, and take on only a few projects at a time, so every one gets our full attention.
+
+## Key facts
+
+- Founder: Cesar Cruz, designer and developer (https://crz.studio/studio)
+- Services: Custom web design; Next.js development; Shopify and headless commerce
+- Pricing: projects start from $2,000 USD, quoted from a short brief
+- Clients: brands worldwide, worked with directly, without account managers
+- 30+ projects: Websites designed, built and launched
+- 3 awards: From CSSDA and Awwwards
+- 6 industries: From board games to auto parts
+- 8–12 weeks: From the first call to launch, for most sites
+- Awards: Website of the day, CSS Design Awards 2026 (CRZ.STUDIO); Honourable Mention, Awwwards 2026 (CRZ.STUDIO); Website of the day, CSS Design Awards 2026 (Table Tales)
+- Contact: hello@crz.studio or https://crz.studio/contact
+
+## Services
+
+- Custom web design: Custom website design, art direction and web motion built around what sets a brand apart.
+- Next.js development: Fast, search-ready websites built with Next.js and a headless CMS the client team can edit.
+- Shopify and headless commerce: Custom Shopify themes and headless Shopify storefronts built on the Storefront API.
+
+## Pages
+
+- [Work](https://crz.studio/work): Case studies of websites designed and built by CRZ.STUDIO
+- [Studio](https://crz.studio/studio): Who runs the studio, how projects work, and answers to common questions
+- [Contact](https://crz.studio/contact): Start a project, ask for support on a live site, or say hello
+
+## Case studies
+
+- [Michell Arango Skin](https://crz.studio/work/michell-arango-skin): A custom online store for a Colombian skincare brand, with product pages built around routines and a checkout powered by Bold. (Skincare | 2025 | E-commerce design, Full-stack development, CMS, Payment Integration)
+- [Kagune Music](https://crz.studio/work/kagune-music): A walkable 3D gallery where visitors discover Kagune’s tracks, read about them, and listen on the site. (Music | 2026 | Creative development, 3D interaction design, Audio integration)
+- [Table Tales](https://crz.studio/work/tab): A personal board game archive with a browsable collection, a play log, and experimental 3D scenes. (Tabletop Games | 2026 | Art direction, Creative development, Motion design)
+- [Atelier Norda](https://crz.studio/work/atelier-norda): A fictional Nordic architecture studio and a hands-on demo of a fully editable, motion-rich website. (Architecture | 2026 | Art direction, CMS, Motion design)
+- [US Wheel And Tire](https://crz.studio/work/us-wheel-and-tire): A headless Shopify store with vehicle fitment search and custom wheel-and-tire package builders. (Automotive | 2024 | E-commerce UX, Shopify, Headless CMS)
+- [Prospective Agency](https://crz.studio/work/prospective-agency): An experimental agency site that puts Prospective’s work, services, and Human Radar methodology in motion. (Creative Marketing | 2026 | Motion design, Creative development, CMS)
+- [All States Cabinetry](https://crz.studio/work/all-states-cabinetry): A custom cabinet store that pairs room inspiration with the finishes, sizes, and details shoppers need to buy. (Cabinetry | 2024 | CMS, Full-stack development, Motion design)
+- [Hidden Gems](https://crz.studio/work/hidden-gems): A custom headless Shopify storefront that brings the language of card collecting into the shopping experience. (Trading Cards | 2025 | Shopify, Headless CMS, E-commerce UX)
+- [Galaxy Generator](https://crz.studio/work/galaxy-generator): A real-time WebGL playground for shaping and recoloring a particle galaxy. (Creative Tools | 2023 | WebGL development, Interaction design, Particle systems)
+
+## FAQ
+
+### Who will I actually work with?
+
+The people who design, build and animate your site. You talk to them directly from the first call to launch day, never through an account manager.
+
+### How long does a website take?
+
+Most custom sites take eight to twelve weeks from the first call to launch, and large storefronts take longer. You get a dated plan before any work starts.
+
+### What does a project cost?
+
+Projects start from $2,000. Every project is quoted from a short brief, because scope varies so much. The brief asks for your budget range, so our first reply already tells you whether we're a fit.
+
+### What happens after launch?
+
+Your team gets a walkthrough and written docs, so you can edit and publish from day one. We stay on for new pages, features and campaigns whenever you need us.
