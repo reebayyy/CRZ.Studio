@@ -153,9 +153,10 @@ async function receiveSubmission(request, response, pathname) {
   return reply(response, 200, { ok: true });
 }
 
-async function handle(request, response) {
+async function handle(request, response, allowLocalIntake) {
   const url = new URL(request.url, 'http://localhost');
   if (request.method === 'POST' && submissionRoutes.has(url.pathname)) {
+    if (!allowLocalIntake) return reply(response, 503, { error: 'Submission storage is unavailable' });
     return receiveSubmission(request, response, url.pathname);
   }
   if (request.method !== 'GET' && request.method !== 'HEAD') {
@@ -180,15 +181,20 @@ async function handle(request, response) {
   return sendFile(request, response, manifest.pages['/404'].html, 404, true);
 }
 
-const server = createServer((request, response) => {
-  handle(request, response).catch((error) => {
+export function handleRequest(request, response, { allowLocalIntake = false } = {}) {
+  return handle(request, response, allowLocalIntake).catch((error) => {
     if (error.code === 'ERR_STREAM_PREMATURE_CLOSE') return;
     console.error(error);
     if (response.headersSent) response.destroy();
-    else reply(response, 500, { error: 'Local server error' });
+    else reply(response, 500, { error: 'Server error' });
   });
-});
+}
 
-server.listen(port, '127.0.0.1', () => {
-  console.log(`CRZ Studio is running at http://127.0.0.1:${server.address().port}/`);
-});
+if (import.meta.main) {
+  const server = createServer((request, response) => {
+    handleRequest(request, response, { allowLocalIntake: true });
+  });
+  server.listen(port, '127.0.0.1', () => {
+    console.log(`CRZ Studio is running at http://127.0.0.1:${server.address().port}/`);
+  });
+}

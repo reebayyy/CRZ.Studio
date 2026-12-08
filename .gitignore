@@ -1,2 +1,7 @@
 /data/
 /node_modules/
+/.vercel/
+/public/
+
+.vercel
+.env*

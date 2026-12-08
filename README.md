@@ -21,4 +21,8 @@ The frontend uses the captured Next.js App Router production output from [CRZ St
 
 Contact submissions and call requests are saved as JSON in the ignored `data/` directory. Local submissions send no email and create no calendar event. Case-study, social, and email links retain their original destinations.
 
+## Vercel deployment
+
+Deploy with `vercel --prod` from the linked project. The Vercel function serves the public pages and assets. Use `npm start` to test form submissions locally. Hosted contact submissions and call requests require persistent storage and a delivery integration.
+
 The [MIT license](LICENSE) applies to the local tooling. The captured CRZ Studio frontend and assets retain their respective rights.
